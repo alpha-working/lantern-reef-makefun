@@ -1,8 +1,8 @@
 # Lantern Reef
 
 ![make.fun bounty](https://make.fun/badge/best-arcade-game-20261201-2000.svg)
-![rank](https://make.fun/badge/best-arcade-game-20261201-2000/OWNER/REPO/rank.svg)
-![reward](https://make.fun/badge/best-arcade-game-20261201-2000/OWNER/REPO/reward.svg)
+![rank](https://make.fun/badge/best-arcade-game-20261201-2000/alpha-working/lantern-reef-makefun/rank.svg)
+![reward](https://make.fun/badge/best-arcade-game-20261201-2000/alpha-working/lantern-reef-makefun/reward.svg)
 
 Lantern Reef is an original one-screen arcade game for the make.fun best arcade game bounty: https://make.fun/c/best-arcade-game-20261201-2000
 
